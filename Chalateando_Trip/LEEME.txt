@@ -1,0 +1,5 @@
+CHALATEANDO TRIP
+Edición de presentación
+
+Abre index.html con Live Server en Visual Studio Code.
+Las preferencias, itinerarios y solicitudes se almacenan en el navegador. No hay servidor, autenticación ni pagos reales. Los mapas externos requieren internet. Las imágenes ilustrativas no identifican necesariamente atractivos específicos. Consulta las fuentes de cada distrito.
